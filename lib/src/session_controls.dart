@@ -5,7 +5,6 @@ const powerNames = <String, String>{
   'hibernate': 'Hibernate',
   'reboot': 'Restart',
   'powerOff': 'Shut down',
-  'session': 'Session',
   'lock': 'Lock',
   'logout': 'Log out',
   'restartDenial': 'Restart Denial',
@@ -15,7 +14,6 @@ const powerIcons = <String, IconData>{
   'hibernate': Icons.bedtime_rounded,
   'reboot': Icons.restart_alt_rounded,
   'powerOff': Icons.power_settings_new_rounded,
-  'session': Icons.person_rounded,
   'lock': Icons.lock_rounded,
   'logout': Icons.logout_rounded,
   'restartDenial': Icons.restart_alt_rounded,
@@ -35,7 +33,6 @@ class _SessionControls extends ConsumerStatefulWidget {
 }
 
 class _SessionControlsState extends ConsumerState<_SessionControls> {
-  bool _menu = false;
   final FocusNode _cancel = FocusNode(debugLabel: 'power-cancel');
   SessionPowerAction? _lastConfirmation;
   @override
@@ -52,11 +49,6 @@ class _SessionControlsState extends ConsumerState<_SessionControls> {
     final controller = ref.read(sessionPowerProvider.notifier);
     final labels = watchOption(ref, LauncherOptions.buttonLabels);
     final confirmation = state.confirmationAction;
-    final menuIds = powerOrder(watchOption(ref, LauncherOptions.powerMenu));
-    final buttons = order.where((id) => !menuIds.contains(id)).toList();
-    if (menuIds.isNotEmpty && !buttons.contains('session')) {
-      buttons.add('session');
-    }
     if (confirmation != _lastConfirmation) {
       _lastConfirmation = confirmation;
       if (confirmation != null) {
@@ -66,29 +58,15 @@ class _SessionControlsState extends ConsumerState<_SessionControls> {
       }
     }
     Widget button(String id) {
-      final action = id == 'session'
-          ? null
-          : SessionPowerAction.values.byName(id);
-      final availability = action == null
-          ? null
-          : state.availabilityFor(action);
+      final action = SessionPowerAction.values.byName(id);
+      final availability = state.availabilityFor(action);
       final enabled =
-          !state.busy &&
-          confirmation == null &&
-          (availability?.enabled ?? true);
+          !state.busy && confirmation == null && availability.enabled;
       return _Pressable(
         label:
-            availability?.unavailableReason ??
+            availability.unavailableReason ??
             localText(context, powerNames[id]!),
-        onPressed: enabled
-            ? () {
-                if (action == null) {
-                  setState(() => _menu = !_menu);
-                } else {
-                  unawaited(controller.request(action));
-                }
-              }
-            : null,
+        onPressed: enabled ? () => unawaited(controller.request(action)) : null,
         child: Row(
           mainAxisSize: MainAxisSize.min,
           children: [
@@ -135,32 +113,11 @@ class _SessionControlsState extends ConsumerState<_SessionControls> {
               ],
             )
           else
-            LayoutBuilder(
-              builder: (context, bounds) {
-                final overflow =
-                    buttons.length * (labels ? 120 : 64) > bounds.maxWidth;
-                final shown = overflow ? ['session'] : buttons;
-                return Row(
-                  mainAxisAlignment: MainAxisAlignment.center,
-                  children: [
-                    for (final id in shown)
-                      Padding(
-                        padding: const EdgeInsets.all(2),
-                        child: button(id),
-                      ),
-                  ],
-                );
-              },
-            ),
-          if (_menu && confirmation == null)
             Wrap(
               alignment: WrapAlignment.center,
               children: [
-                for (final id in {
-                  ...order.where((id) => id != 'session'),
-                  ...menuIds,
-                })
-                  button(id),
+                for (final id in order)
+                  Padding(padding: const EdgeInsets.all(2), child: button(id)),
               ],
             ),
           if (state.error != null)

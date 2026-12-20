@@ -66,7 +66,7 @@ abstract final class LauncherOptions {
   );
   static const powerButtons = TextOption(
     '$optionPrefix.powerButtons',
-    initial: '["suspend","reboot","powerOff","session","lock","logout"]',
+    initial: '["suspend","reboot","powerOff","lock","logout"]',
   );
   static const powerMenu = TextOption('$optionPrefix.powerMenu');
   static const buttonLabels = SwitchOption(

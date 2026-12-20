@@ -1782,7 +1782,6 @@ class LauncherPlusState extends ConsumerState<LauncherPlus>
               _NoticeBar(notice: notice),
             ],
             if (powerOrder(watchOption(ref, LauncherOptions.powerButtons))
-                .where((id) => id != 'session')
                 .isNotEmpty)
               const SizedBox(height: 12),
             ConstrainedBox(

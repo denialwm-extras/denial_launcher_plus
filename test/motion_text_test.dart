@@ -17,10 +17,7 @@ const _copy = {
 };
 
 /// Older labels for Denial's launcherMotion option, which Denial 0.7.5 lacks.
-const _oldLabels = [
-  'Denial default',
-  'Scale (experimental)',
-];
+const _oldLabels = ['Denial default', 'Scale (experimental)'];
 
 Future<Harness> _openMotion(
   WidgetTester t, {

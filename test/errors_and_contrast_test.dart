@@ -193,32 +193,30 @@ void main() {
       semantics.dispose();
     },
   );
-  testWidgets(
-    'zero tabs recovery uses menu and consumes one record',
-    (t) async {
-      final j = const TabJournal([])
-          .delete(const LauncherTab.favorites(), 0, 1);
-      final h = await pumpLauncher(
-        t,
-        locale: const Locale('en'),
-        options: {
-          LauncherOptions.tabs.id: '[]',
-          LauncherOptions.tabJournal.id: j.encode(),
-          LauncherOptions.favorites.id: '["terminal.desktop"]',
-        },
-      );
-      await r.background(t);
-      expect(find.text('Restore Favorites'), findsOneWidget);
-      expect(find.text('Restore tabs'), findsNothing);
-      await t.tap(r.k('menu-restoreFavorites'));
-      await t.pump();
-      expect(r.journal(h).records, isEmpty);
-      expect(
-        h.settings.option(LauncherOptions.favorites.id),
-        '["terminal.desktop"]',
-      );
-    },
-  );
+  testWidgets('zero tabs recovery uses menu and consumes one record', (
+    t,
+  ) async {
+    final j = const TabJournal([]).delete(const LauncherTab.favorites(), 0, 1);
+    final h = await pumpLauncher(
+      t,
+      locale: const Locale('en'),
+      options: {
+        LauncherOptions.tabs.id: '[]',
+        LauncherOptions.tabJournal.id: j.encode(),
+        LauncherOptions.favorites.id: '["terminal.desktop"]',
+      },
+    );
+    await r.background(t);
+    expect(find.text('Restore Favorites'), findsOneWidget);
+    expect(find.text('Restore tabs'), findsNothing);
+    await t.tap(r.k('menu-restoreFavorites'));
+    await t.pump();
+    expect(r.journal(h).records, isEmpty);
+    expect(
+      h.settings.option(LauncherOptions.favorites.id),
+      '["terminal.desktop"]',
+    );
+  });
   test('semantic disabled/error palette contrast against isolated solid surfaces', () {
     double contrast(Color a, Color b) {
       final x = a.computeLuminance(), y = b.computeLuminance();

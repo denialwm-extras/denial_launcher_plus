@@ -1079,10 +1079,8 @@ class _ConfigCardState extends ConsumerState<_ConfigCard> {
             powerNames[id]!,
             _Segmented(
               label: powerNames[id]!,
-              choices: const {'on': 'Button', 'menu': 'Menu', 'off': 'Hidden'},
-              value: order.contains(id)
-                  ? (menu.contains(id) ? 'menu' : 'on')
-                  : 'off',
+              choices: const {'on': 'Button', 'off': 'Hidden'},
+              value: order.contains(id) ? 'on' : 'off',
               onChanged: (v) {
                 save(
                   v == 'off'
@@ -1093,11 +1091,7 @@ class _ConfigCardState extends ConsumerState<_ConfigCard> {
                 );
                 _option(
                   LauncherOptions.powerMenu,
-                  favoritesCodec.encode(
-                    v == 'menu'
-                        ? [...menu.where((s) => s != id), id]
-                        : menu.where((s) => s != id).toList(),
-                  ),
+                  favoritesCodec.encode(menu.where((s) => s != id).toList()),
                 );
               },
             ),

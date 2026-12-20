@@ -8,6 +8,7 @@ import 'package:denial_launcher_plus/src/model/presets.dart';
 import 'support/preset_maps.dart';
 
 import 'package:denial_launcher_plus/src/launcher_plus.dart';
+import 'package:material_ui/material_ui.dart' show Icons;
 import 'package:flutter/widgets.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -456,6 +457,23 @@ void main() {
       });
     }
   }
+  testWidgets('no person button, even with older saved session settings', (
+    tester,
+  ) async {
+    await pumpLauncher(tester);
+    expect(find.byIcon(Icons.person_rounded), findsNothing);
+    expect(find.byIcon(Icons.logout_rounded), findsOneWidget);
+    await pumpLauncher(
+      tester,
+      options: {
+        LauncherOptions.powerButtons.id: '["session","lock","logout"]',
+        LauncherOptions.powerMenu.id: '["logout"]',
+      },
+    );
+    expect(find.byIcon(Icons.person_rounded), findsNothing);
+    expect(find.byIcon(Icons.lock_rounded), findsOneWidget);
+    expect(find.byIcon(Icons.logout_rounded), findsOneWidget);
+  });
   testWidgets(
     'session request, cancellation and confirmation use only the fake',
     (tester) async {
