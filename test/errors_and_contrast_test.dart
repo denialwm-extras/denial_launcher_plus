@@ -13,8 +13,7 @@ import 'support/harness.dart';
 import 'saved_data_and_undo_test.dart' as r;
 
 void main() {
-  for (final language in ['en', 'pt']) {
-    final pt = language == 'pt';
+  for (final language in ['en']) {
     testWidgets('localized Retry failure path $language', (t) async {
       await pumpLauncher(
         t,
@@ -23,14 +22,10 @@ void main() {
       );
       await pressKey(t, LogicalKeyboardKey.comma, control: true);
       await t.pumpAndSettle();
-      final retry = find.text(pt ? 'Tentar novamente' : 'Retry');
+      final retry = find.text('Retry');
       expect(retry, findsOneWidget);
       expect(
-        find.text(
-          pt
-              ? 'Não foi possível salvar. Suas mudanças continuam aqui.'
-              : "Couldn't save settings. Your changes are still here.",
-        ),
+        find.text("Couldn't save settings. Your changes are still here."),
         findsOneWidget,
       );
       await t.tap(retry);
@@ -58,18 +53,11 @@ void main() {
           },
         );
         await r.background(t);
-        expect(
-          find.text(pt ? 'Restaurar favoritos' : 'Restore Favorites'),
-          findsOneWidget,
-        );
+        expect(find.text('Restore Favorites'), findsOneWidget);
         await t.tap(r.k('menu-restoreFavorites'));
         await t.pump();
         expect(
-          find.text(
-            pt
-                ? 'Já existe uma aba chamada Work Á. Renomeie para restaurar.'
-                : 'A tab named Work Á already exists. Rename to restore.',
-          ),
+          find.text('A tab named Work Á already exists. Rename to restore.'),
           findsOneWidget,
         );
         expect(r.journal(h).records.length, 1);
@@ -96,7 +84,7 @@ void main() {
     expect(journal.records, isEmpty);
   });
   for (final mode in ['grid', 'rofi']) {
-    for (final language in ['en', 'pt']) {
+    for (final language in ['en']) {
       testWidgets('three fields full target/focus at 200% $mode $language', (
         t,
       ) async {
@@ -147,10 +135,7 @@ void main() {
         await t.tap(r.k('add-favorite'));
         await t.pump();
         await check('favorite-filter');
-        expect(
-          find.text(language == 'pt' ? 'Concluir' : 'Done'),
-          findsOneWidget,
-        );
+        expect(find.text('Done'), findsOneWidget);
         // Merely opening/focusing fields never changes saved icon motion.
         expect(h.settings.option(LauncherOptions.iconAnimation.id), 'grow');
       });
@@ -209,13 +194,13 @@ void main() {
     },
   );
   testWidgets(
-    'Portuguese zero tabs recovery uses translated menu and consumes one record',
+    'zero tabs recovery uses menu and consumes one record',
     (t) async {
       final j = const TabJournal([])
           .delete(const LauncherTab.favorites(), 0, 1);
       final h = await pumpLauncher(
         t,
-        locale: const Locale('pt', 'BR'),
+        locale: const Locale('en'),
         options: {
           LauncherOptions.tabs.id: '[]',
           LauncherOptions.tabJournal.id: j.encode(),
@@ -223,8 +208,8 @@ void main() {
         },
       );
       await r.background(t);
-      expect(find.text('Restaurar favoritos'), findsOneWidget);
-      expect(find.text('Restaurar abas'), findsNothing);
+      expect(find.text('Restore Favorites'), findsOneWidget);
+      expect(find.text('Restore tabs'), findsNothing);
       await t.tap(r.k('menu-restoreFavorites'));
       await t.pump();
       expect(r.journal(h).records, isEmpty);

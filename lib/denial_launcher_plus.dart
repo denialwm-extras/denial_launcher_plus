@@ -48,7 +48,6 @@ final class OpenApplicationsAlias implements ShellAction {
   String label(BuildContext context) =>
       switch (Localizations.maybeLocaleOf(context)?.languageCode) {
         'zh' => '打开应用列表',
-        'pt' => 'Abrir aplicativos',
         _ => 'Open applications',
       };
 

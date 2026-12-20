@@ -523,17 +523,4 @@ void main() {
       expect(tester.takeException(), isNull);
     });
   });
-
-  group('Portuguese', () {
-    testWidgets('pt_BR shows the settings in Portuguese', (tester) async {
-      await pumpLauncher(tester, locale: const Locale('pt', 'BR'));
-      await pressKey(tester, LogicalKeyboardKey.comma, control: true);
-      expect(find.text('Configurações do Launcher+'), findsOne);
-      expect(find.text('Aparência'), findsOne);
-      expect(find.text('Comportamento'), findsOne);
-      await selectConfigSection(tester, 'behavior');
-      await tester.pump();
-      expect(find.text('Aceitar nomes parecidos'), findsOne);
-    });
-  });
 }

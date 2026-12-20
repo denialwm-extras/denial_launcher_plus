@@ -1,7 +1,6 @@
-/// Launcher+'s own text, in English and Brazilian Portuguese. The host's
-/// [LauncherStrings] cover the shared launcher text (search, loading,
-/// launch); these cover what only Launcher+ shows. Like
-/// denial_default_apps, the language follows Denial's locale.
+/// Launcher+'s own text, in English. The host's [LauncherStrings] cover the
+/// shared launcher text (search, loading, launch); these cover what only
+/// Launcher+ shows.
 library;
 
 import 'package:flutter/widgets.dart';
@@ -256,136 +255,8 @@ final class PlusStrings {
     },
   );
 
-  static const PlusStrings portuguese = PlusStrings._(
-    settingsTitle: 'Configurações do Launcher+',
-    openSettings: 'Configurações do Launcher+ (Ctrl+,)',
-    closeSettings: 'Fechar configurações',
-    layoutTab: 'Layout',
-    lookTab: 'Aparência',
-    motionTab: 'Animação',
-    favoritesTab: 'Favoritos',
-    behaviorTab: 'Comportamento',
-    resetSection: 'Restaurar esta seção',
-    mode: 'Modo',
-    modeGrid: 'Grade de apps',
-    modeRofi: 'Rofi',
-    position: 'Posição',
-    positionLayout: 'Padrão deste modo',
-    positionCenter: 'Centro',
-    positionTop: 'Topo, no centro',
-    positionRise: 'Subir até o centro (tela cheia)',
-    positionFollow: 'Igual ao Denial',
-    fitPanel: 'Ajustar painel',
-    fitPanelHint: 'Ajusta o painel a este modo',
-    gridSection: 'Grade de apps',
-    rofiSection: 'Rofi',
-    width: 'Largura',
-    height: 'Altura',
-    columns: 'Colunas',
-    iconSize: 'Tamanho do ícone',
-    showFavorites: 'Mostrar favoritos',
-    showRecent: 'Mostrar apps recentes',
-    showCategories: 'Mostrar categorias',
-    paging: 'Navegar com',
-    pagingScroll: 'Rolagem',
-    pagingPages: 'Páginas',
-    visibleRows: 'Linhas visíveis',
-    secondaryText: 'Informação extra à direita',
-    searchSymbol: 'Símbolo da busca',
-    searchSymbolNone: 'Nenhum',
-    on: 'Ligado',
-    off: 'Desligado',
-    decrease: 'Diminuir',
-    increase: 'Aumentar',
-    theme: 'Tema',
-    themeFollow: 'Seguir o Denial',
-    themeDark: 'Vidro escuro',
-    themeLight: 'Vidro claro',
-    themeSolid: 'Sólido',
-    opacity: 'Opacidade do painel',
-    opacityHint: 'Para vidro escuro e claro',
-    accent: 'Cor de destaque',
-    accentDenial: 'Cor do Denial',
-    accentCustom: 'Personalizada',
-    accentHexHint: 'Color code (#RRGGBB)',
-    fontSize: 'Tamanho da fonte',
-    labelLines: 'Linhas para o nome do app',
-    lookNote:
-        'O desfoque e os cantos arredondados são definidos nas configurações '
-        'do Denial.',
-    openStyle: 'Estilo ao abrir',
-    closeStyle: 'Estilo ao fechar',
-    styleAuto: 'Automático',
-    styleFade: 'Esmaecer',
-    styleScale: 'Escala',
-    styleSlideUp: 'Deslizar para cima',
-    styleNone: 'Nenhum',
-    stagger: 'Ícones aparecem um a um',
-    hover: 'Efeito ao passar o mouse',
-    hoverLift: 'Elevar',
-    hoverGlow: 'Brilho',
-    hoverWash: 'Realce',
-    hoverLiftHelp: 'Eleva o ícone um pouco. Pausa durante a rolagem.',
-    stageHeading: 'Fundo atrás do Launcher+',
-    dimBackground: 'Escurecer o fundo',
-    blurBackground: 'Desfocar o fundo',
-    blurBackgroundHelp: 'Usa a opção de transparência do Denial',
-    clickOutside: 'Clicar fora fecha',
-    searchTween: 'Esmaecer resultados ao digitar',
-    modeCrossfade: 'Transição suave entre modos',
-    launchPulse: 'Pulsar ao abrir um app',
-    speed: 'Velocidade',
-    reduceMotion: 'Reduzir animações',
-    systemReducedMotion:
-        'O Denial pede animações reduzidas, então elas estão desligadas.',
-    pluginResults: 'Resultados de outros plugins',
-    searchScope: 'A busca considera',
-    scopeAll: 'Nome, palavras-chave, categorias',
-    scopeName: 'Só o nome',
-    fuzzy: 'Aceitar nomes parecidos',
-    rememberQuery: 'Lembrar última busca',
-    hiddenApps: 'Apps ocultos',
-    noHiddenApps:
-        'Nenhum app oculto. Clique com o botão direito num app para ocultá-lo.',
-    restore: 'Restaurar',
-    restoreAll: 'Restaurar todos',
-    behaviorNote: 'O Launcher+ sempre fecha depois de abrir um app.',
-    favoritesRow: 'Favoritos',
-    addApp: '+ Adicionar app',
-    filterApps: 'Filtrar apps',
-    favoritesFull: 'Os favoritos estão cheios (20 apps).',
-    noFavorites: 'Nenhum favorito ainda.',
-    favoritesHint: 'Ctrl+D adiciona o app selecionado aos favoritos',
-    notInstalled: 'não instalado',
-    moveUp: 'Subir',
-    moveDown: 'Descer',
-    remove: 'Remover',
-    noMatches: 'Nada encontrado',
-    pressEscToClear: 'Aperte Esc para limpar',
-    noAppsMatchPrefix: 'Nenhum app encontrado para',
-    launch: 'Abrir',
-    addFavorite: 'Adicionar aos favoritos',
-    removeFavorite: 'Remover dos favoritos',
-    hideApp: 'Ocultar do Launcher+',
-    itemMenu: 'Menu do app',
-    page: 'Página',
-    categories: {
-      AppCategory.all: 'Todos',
-      AppCategory.internet: 'Internet',
-      AppCategory.development: 'Desenvolvimento',
-      AppCategory.media: 'Mídia',
-      AppCategory.graphics: 'Gráficos',
-      AppCategory.games: 'Jogos',
-      AppCategory.office: 'Escritório',
-      AppCategory.education: 'Educação',
-      AppCategory.system: 'Sistema',
-      AppCategory.utilities: 'Utilitários',
-    },
-  );
-
-  /// Portuguese for any `pt` locale, English otherwise.
-  static PlusStrings forLocale(String locale) =>
-      locale.startsWith('pt') ? portuguese : english;
+  /// English text for all locales.
+  static PlusStrings forLocale(String locale) => english;
 
   static PlusStrings of(BuildContext context) => forLocale(localeOf(context));
 
@@ -510,169 +381,70 @@ const launcherMotionAutoLabel = 'Scale (auto)';
 /// Motion tab label for the saved `scale` style.
 const launcherMotionScaleLabel = 'Scale';
 
-/// Note at the top of the Motion section. Portuguese comes from [localText].
+/// Note at the top of the Motion section.
 const launcherMotionNote =
     'Choose how Launcher+ opens and closes. Denial may add its own effect too.';
 
-/// Portuguese for English labels used by the settings controls; English and
-/// unknown labels are returned unchanged.
-String localText(BuildContext context, String value) {
-  if (Localizations.maybeLocaleOf(context)?.languageCode != 'pt') return value;
-  return const <String, String>{
-        'Session button order': 'Ordem dos botões de sessão',
-        'Size': 'Tamanho',
-        'Content': 'Conteúdo',
-        'Background': 'Fundo',
-        'Text and shape': 'Texto e formato',
-        'Opening and closing': 'Abertura e fechamento',
-        'Icons': 'Ícones',
-        'Settings section': 'Seção de configurações',
-        'More appearance options': 'Mais opções de aparência',
-        'More icon and animation options': 'Mais opções de ícones e animações',
-        'More behavior options': 'Mais opções de comportamento',
-        'Retry': 'Tentar novamente',
-        'Retry saving settings': 'Tentar salvar as configurações novamente',
-        "Couldn't save settings. Your changes are still here.":
-            'Não foi possível salvar. Suas mudanças continuam aqui.',
-        'Done': 'Concluir',
-        'Reset': 'Redefinir',
-        launcherMotionNote: 'Escolha como o Launcher+ abre e fecha. O Denial também pode somar um efeito próprio.',
-        launcherMotionAutoLabel: 'Escala (auto)',
-        launcherMotionScaleLabel: 'Escala',
-        'Blur': 'Desfoque',
-        'No apps found': 'Nenhum app encontrado',
-        'Power and session': 'Energia e sessão',
-        'Show button labels': 'Mostrar nomes dos botões',
-        'Sleep': 'Suspender',
-        'Hibernate': 'Hibernar',
-        'Restart': 'Reiniciar',
-        'Shut down': 'Desligar',
-        'Session': 'Sessão',
-        'Lock': 'Bloquear',
-        'Log out': 'Sair da sessão',
-        'Restart Denial': 'Reiniciar o Denial',
-        'Move earlier': 'Mover antes',
-        'Move later': 'Mover depois',
-        'Button': 'Botão',
-        'Menu': 'Menu',
-        'Hidden': 'Oculto',
-        'Cancel': 'Cancelar',
-        'Confirm': 'Confirmar',
-        "Switching users isn't available yet.":
-            'Ainda não é possível trocar de usuário por aqui.',
-        'Selection animation': 'Animação da seleção',
-        'Favorites animation': 'Animação dos favoritos',
-        'Animation between categories and pages':
-            'Animação entre categorias e páginas',
-        'Icon animation': 'Animação dos ícones',
-        'Animate icons on open': 'Animar ícones ao abrir',
-        'Highlight icons on hover': 'Destacar ícones ao passar o mouse',
-        'Show tooltips on hover': 'Mostrar dicas ao passar o mouse',
-        'Slide direction': 'Direção do movimento',
-        'Up': 'Para cima',
-        'Down': 'Para baixo',
-        'Bottom': 'Embaixo',
-        'Visible rows': 'Linhas visíveis',
-        'Text size': 'Tamanho do texto',
-        'Spacing': 'Espaçamento',
-        'Dim background': 'Escurecer fundo',
-        'Blur behind settings': 'Desfocar atrás das configurações',
-        'All': 'Todos',
-        'Open apps may close.': 'Os apps abertos podem ser fechados.',
-      }[value] ??
-      value;
-}
+/// Returns [value] as-is in English.
+String localText(BuildContext context, String value) => value;
 
-/// Text for the launcher tabs, in English and Portuguese.
+/// Text for the launcher tabs, in English.
 final class TabStrings {
-  const TabStrings._(this._pt);
+  const TabStrings._();
 
-  static const en = TabStrings._(false);
-  static const pt = TabStrings._(true);
+  static const en = TabStrings._();
 
-  static TabStrings of(BuildContext context) =>
-      localeOf(context).startsWith('pt') ? pt : en;
+  static TabStrings of(BuildContext context) => en;
 
-  final bool _pt;
+  String get all => 'All';
+  String get tabsTitle => 'Tabs';
+  String get newTab => 'New tab';
+  String get tabName => 'Tab name';
+  String get duplicate => 'A tab with this name already exists';
+  String get restoreFavorites => 'Restore Favorites';
+  String get rename => 'Rename';
+  String get moveLeft => 'Move left';
+  String get moveRight => 'Move right';
+  String get deleteTab => 'Delete tab';
+  String get undo => 'Undo';
+  String get tabsMenu => 'Tabs';
+  String get back => 'Back';
+  String get addToNewTab => 'Add to new tab…';
+  String get open => 'Open';
+  String get showTabBar => 'Show tab bar';
+  String get favoritesFirst => 'Favorites first in All';
+  String get favoritesFirstForced => 'Because there is no Favorites tab';
+  String get noTabs => 'No tabs. Create one with New tab.';
+  String get favoritesDeleted =>
+      'Favorites tab deleted. Favorites now appear first in All.';
+  String get clearSearch => 'Clear search';
+  String get favorites => 'Favorites';
+  String get tabMenu => 'Tab menu';
+  String get tabStrip => 'Tabs';
+  String get restoreLimit => 'Remove a tab to restore this one.';
+  String get viewTabs => 'View tabs';
+  String get invalidDelete => 'Tab data is invalid. Nothing was deleted.';
+  String get invalidJournal =>
+      'Deleted tabs could not be read. Nothing was changed.';
+  String get invalidRestore => 'Tab data is invalid. Nothing was restored.';
+  String restored(String name) => 'Restored $name.';
+  String restoreConflict(String name) =>
+      'A tab named $name already exists. Rename to restore.';
+  String validationError(String message) => 'Error: $message';
+  String get noApps => 'No apps';
 
-  String get all => _pt ? 'Todos' : 'All';
-  String get tabsTitle => _pt ? 'Abas' : 'Tabs';
-  String get newTab => _pt ? 'Nova aba' : 'New tab';
-  String get tabName => _pt ? 'Nome da aba' : 'Tab name';
-  String get duplicate => _pt
-      ? 'Já existe uma aba com esse nome'
-      : 'A tab with this name already exists';
-  String get restoreFavorites =>
-      _pt ? 'Restaurar favoritos' : 'Restore Favorites';
-  String get rename => _pt ? 'Renomear' : 'Rename';
-  String get moveLeft => _pt ? 'Mover para a esquerda' : 'Move left';
-  String get moveRight => _pt ? 'Mover para a direita' : 'Move right';
-  String get deleteTab => _pt ? 'Excluir aba' : 'Delete tab';
-  String get undo => _pt ? 'Desfazer' : 'Undo';
-  String get tabsMenu => _pt ? 'Abas' : 'Tabs';
-  String get back => _pt ? 'Voltar' : 'Back';
-  String get addToNewTab => _pt ? 'Adicionar a nova aba…' : 'Add to new tab…';
-  String get open => _pt ? 'Abrir' : 'Open';
-  String get showTabBar => _pt ? 'Mostrar a barra de abas' : 'Show tab bar';
-  String get favoritesFirst =>
-      _pt ? 'Favoritos primeiro em Todos' : 'Favorites first in All';
-  String get favoritesFirstForced => _pt
-      ? 'Porque não há uma aba Favoritos'
-      : 'Because there is no Favorites tab';
-  String get noTabs => _pt
-      ? 'Nenhuma aba. Crie uma com Nova aba.'
-      : 'No tabs. Create one with New tab.';
-  String get favoritesDeleted => _pt
-      ? 'Aba Favoritos excluída. Os favoritos agora aparecem primeiro em Todos.'
-      : 'Favorites tab deleted. Favorites now appear first in All.';
-  String get clearSearch => _pt ? 'Limpar a busca' : 'Clear search';
-  String get favorites => _pt ? 'Favoritos' : 'Favorites';
-  String get tabMenu => _pt ? 'Menu da aba' : 'Tab menu';
-  String get tabStrip => _pt ? 'Abas' : 'Tabs';
-  String get restoreLimit => _pt
-      ? 'Remova uma aba para restaurar esta.'
-      : 'Remove a tab to restore this one.';
-  String get viewTabs => _pt ? 'Ver abas' : 'View tabs';
-  String get invalidDelete => _pt
-      ? 'Os dados das abas são inválidos. Nada foi excluído.'
-      : 'Tab data is invalid. Nothing was deleted.';
-  String get invalidJournal => _pt
-      ? 'Não foi possível ler as abas excluídas. Nada foi alterado.'
-      : 'Deleted tabs could not be read. Nothing was changed.';
-  String get invalidRestore => _pt
-      ? 'Os dados das abas são inválidos. Nada foi restaurado.'
-      : 'Tab data is invalid. Nothing was restored.';
-  String restored(String name) => _pt ? '$name restaurada.' : 'Restored $name.';
-  String restoreConflict(String name) => _pt
-      ? 'Já existe uma aba chamada $name. Renomeie para restaurar.'
-      : 'A tab named $name already exists. Rename to restore.';
-  String validationError(String message) =>
-      _pt ? 'Erro: $message' : 'Error: $message';
-  String get noApps => _pt ? 'Nenhum app' : 'No apps';
-
-  /// The Favorites tab keeps its stored English name until renamed; it is
-  /// shown in the person's language.
+  /// The Favorites tab keeps its stored English name until renamed.
   String nameOf(LauncherTab tab) =>
       tab.isFavorites && tab.name == 'Favorites' ? favorites : tab.name;
 
-  String deleted(String name) => _pt
-      ? '$name excluída. Os apps não foram removidos.'
-      : '$name deleted. Apps were not removed.';
-  String emptyTab(String name) => _pt
-      ? 'Nenhum app em $name ainda. Clique com o botão direito em um app '
-            'em Todos e escolha Adicionar a $name.'
-      : 'No apps in $name yet. Right-click an app in All and choose Add to '
-            '$name.';
-  String addTo(String name) => _pt ? 'Adicionar a $name' : 'Add to $name';
-  String addedTo(String name) => _pt ? 'Adicionado a $name' : 'Added to $name';
-  String removeFrom(String name) =>
-      _pt ? 'Remover de $name' : 'Remove from $name';
-  String removedFrom(String name) =>
-      _pt ? 'Removido de $name' : 'Removed from $name';
-  String appCount(int count) => _pt
-      ? (count == 1 ? '1 app' : '$count apps')
-      : (count == 1 ? '1 app' : '$count apps');
-  String noMatch(String query) => _pt
-      ? 'Nenhum app encontrado para "$query".'
-      : 'No apps found for "$query".';
+  String deleted(String name) => '$name deleted. Apps were not removed.';
+  String emptyTab(String name) =>
+      'No apps in $name yet. Right-click an app in All and choose Add to '
+      '$name.';
+  String addTo(String name) => 'Add to $name';
+  String addedTo(String name) => 'Added to $name';
+  String removeFrom(String name) => 'Remove from $name';
+  String removedFrom(String name) => 'Removed from $name';
+  String appCount(int count) => count == 1 ? '1 app' : '$count apps';
+  String noMatch(String query) => 'No apps found for "$query".';
 }

@@ -14,19 +14,12 @@ const _copy = {
     scale: 'Scale',
     note: 'Choose how Launcher+ opens and closes. Denial may add its own effect too.',
   ),
-  'pt': (
-    auto: 'Escala (auto)',
-    scale: 'Escala',
-    note: 'Escolha como o Launcher+ abre e fecha. O Denial também pode somar um efeito próprio.',
-  ),
 };
 
 /// Older labels for Denial's launcherMotion option, which Denial 0.7.5 lacks.
 const _oldLabels = [
   'Denial default',
-  'Padrão do Denial',
   'Scale (experimental)',
-  'Escala (experimental)',
 ];
 
 Future<Harness> _openMotion(
@@ -58,12 +51,11 @@ void main() {
     expect(launcherMotionAutoLabel, _copy['en']!.auto);
     expect(launcherMotionScaleLabel, _copy['en']!.scale);
     expect(launcherMotionNote, _copy['en']!.note);
-    // Keep the note short in both languages.
+    // Keep the note short.
     expect(RegExp(r'\.( |$)').allMatches(launcherMotionNote).length, 2);
-    expect(RegExp(r'\.( |$)').allMatches(_copy['pt']!.note).length, 2);
   });
 
-  for (final language in ['en', 'pt']) {
+  for (final language in ['en']) {
     final copy = _copy[language]!;
     testWidgets('motion tab labels and note in $language', (t) async {
       final h = await _openMotion(t, language: language);

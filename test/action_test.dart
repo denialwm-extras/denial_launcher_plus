@@ -41,7 +41,7 @@ void main() {
     expect(_validText(action.provider, 256, required: true), isTrue);
   });
 
-  for (final locale in const [Locale('en'), Locale('zh'), Locale('pt', 'BR')]) {
+  for (final locale in const [Locale('en'), Locale('zh')]) {
     testWidgets('label and description are valid in $locale', (tester) async {
       late String label;
       late String description;
@@ -60,7 +60,6 @@ void main() {
       );
       expect(_validText(label, 256, required: true), isTrue);
       expect(_validText(description, 2048), isTrue);
-      if (locale.languageCode == 'pt') expect(label, 'Abrir aplicativos');
     });
   }
 

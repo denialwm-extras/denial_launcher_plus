@@ -1,5 +1,5 @@
 // The only restore action in any menu or in Settings is
-// "Restore Favorites" / "Restaurar favoritos". It shows only while the
+// "Restore Favorites". It shows only while the
 // deleted Favorites tab is recoverable, even with zero tabs, and leaves once
 // restored. Deleted custom tabs keep their saved recovery data but are not
 // offered; the 6 s Undo of any deletion still works.
@@ -62,10 +62,9 @@ void main() {
     expect(j.records.length, 3);
   });
 
-  for (final language in ['en', 'pt']) {
-    final pt = language == 'pt';
-    final label = pt ? 'Restaurar favoritos' : 'Restore Favorites';
-    final old = pt ? 'Restaurar abas' : 'Restore tabs';
+  for (final language in ['en']) {
+    const label = 'Restore Favorites';
+    const old = 'Restore tabs';
 
     for (final mode in ['grid', 'rofi']) {
       testWidgets('no deletion: no restore row anywhere $mode $language', (

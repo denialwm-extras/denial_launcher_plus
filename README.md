@@ -12,9 +12,6 @@ two styles, and one key switches between them:
 
 The gear in the search bar opens the settings. Changes show up right away.
 
-Launcher+ speaks English and Brazilian Portuguese. It uses the same language
-as Denial.
-
 ## Install
 
 Open a terminal while Denial is running and paste this line. It swaps the
@@ -110,7 +107,7 @@ A `pubspec_overrides.yaml` file (not in the repository) can point
 - `lib/src/model/`: search, favorites, tabs, sizes and animation timing.
 - `lib/src/options.dart`: the saved settings.
 - `lib/src/placement.dart`: where the launcher sits on screen.
-- `lib/src/strings.dart`: English and Portuguese text.
+- `lib/src/strings.dart`: UI text.
 - `lib/src/launcher_plus.dart` and the files next to it: what you see.
 
 ## License

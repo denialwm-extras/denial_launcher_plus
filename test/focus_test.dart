@@ -22,7 +22,7 @@ Finder _k(String id) => find.byKey(ValueKey(id));
 void main() {
   for (final mode in ['grid', 'rofi']) {
     for (final scale in [1.0, 2.0]) {
-      for (final language in ['en', 'pt']) {
+      for (final language in ['en']) {
         testWidgets(
           'field focus ring follows FocusNode $mode ${(scale * 100).round()}% $language',
           (t) async {
