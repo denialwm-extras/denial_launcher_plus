@@ -1,8 +1,8 @@
 import 'dart:math' as math;
 
-import 'package:denial_launcher_plus/src/model/tabs.dart';
-import 'package:denial_launcher_plus/src/model/tab_journal.dart';
-import 'package:denial_launcher_plus/src/options.dart';
+import 'package:licorice_launcher_plus/src/model/tabs.dart';
+import 'package:licorice_launcher_plus/src/model/tab_journal.dart';
+import 'package:licorice_launcher_plus/src/options.dart';
 import 'package:denial_flutter_sdk/theme.dart';
 import 'package:denial_flutter_sdk/settings.dart';
 import 'package:flutter/services.dart';

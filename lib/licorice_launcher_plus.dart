@@ -42,7 +42,7 @@ final class OpenApplicationsAlias implements ShellAction {
   String get id => actionId;
 
   @override
-  String get provider => 'Launcher+';
+  String get provider => 'Launcher+ for Denial';
 
   @override
   String label(BuildContext context) =>

@@ -8,10 +8,10 @@ import 'package:denial_flutter_sdk/rendering.dart';
 import 'package:denial_flutter_sdk/models.dart';
 import 'package:denial_flutter_sdk/settings.dart';
 import 'package:denial_flutter_sdk/theme.dart';
-import 'package:denial_launcher_plus/src/launcher_plus.dart';
-import 'package:denial_launcher_plus/src/model/layout.dart';
-import 'package:denial_launcher_plus/src/options.dart';
-import 'package:denial_launcher_plus/src/placement.dart';
+import 'package:licorice_launcher_plus/src/launcher_plus.dart';
+import 'package:licorice_launcher_plus/src/model/layout.dart';
+import 'package:licorice_launcher_plus/src/options.dart';
+import 'package:licorice_launcher_plus/src/placement.dart';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
 

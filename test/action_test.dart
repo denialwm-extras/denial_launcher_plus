@@ -2,7 +2,7 @@ import 'dart:convert';
 
 import 'package:denial_flutter_sdk/actions.dart';
 import 'package:denial_flutter_sdk/services.dart';
-import 'package:denial_launcher_plus/denial_launcher_plus.dart';
+import 'package:licorice_launcher_plus/licorice_launcher_plus.dart';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
 

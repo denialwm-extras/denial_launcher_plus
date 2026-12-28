@@ -3,10 +3,10 @@
 // deleted Favorites tab is recoverable, even with zero tabs, and leaves once
 // restored. Deleted custom tabs keep their saved recovery data but are not
 // offered; the 6 s Undo of any deletion still works.
-import 'package:denial_launcher_plus/src/launcher_plus.dart';
-import 'package:denial_launcher_plus/src/model/tab_journal.dart';
-import 'package:denial_launcher_plus/src/model/tabs.dart';
-import 'package:denial_launcher_plus/src/options.dart';
+import 'package:licorice_launcher_plus/src/launcher_plus.dart';
+import 'package:licorice_launcher_plus/src/model/tab_journal.dart';
+import 'package:licorice_launcher_plus/src/model/tabs.dart';
+import 'package:licorice_launcher_plus/src/options.dart';
 import 'package:flutter/gestures.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter/widgets.dart';

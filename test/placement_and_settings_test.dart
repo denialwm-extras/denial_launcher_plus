@@ -1,8 +1,8 @@
 import 'package:denial_flutter_sdk/launcher.dart';
 import 'package:denial_flutter_sdk/settings.dart';
 import 'package:denial_flutter_sdk/theme.dart';
-import 'package:denial_launcher_plus/denial_launcher_plus.dart';
-import 'package:denial_launcher_plus/src/options.dart';
+import 'package:licorice_launcher_plus/licorice_launcher_plus.dart';
+import 'package:licorice_launcher_plus/src/options.dart';
 import 'package:flutter/gestures.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter/widgets.dart';

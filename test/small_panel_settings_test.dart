@@ -1,4 +1,4 @@
-import 'package:denial_launcher_plus/src/options.dart';
+import 'package:licorice_launcher_plus/src/options.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';

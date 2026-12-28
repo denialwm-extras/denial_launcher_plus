@@ -1,5 +1,5 @@
 {
-  "name": "denial_launcher_plus",
+  "name": "licorice_launcher_plus",
   "description": "A new app launcher for Denial, with an app grid, a short Rofi-style list, favorites and built-in settings.",
   "publish_to": "none",
   "version": "0.0.0",
@@ -18,7 +18,7 @@
   },
   "denial_plugin": {
     "schema": 1,
-    "name": "Launcher+",
+    "name": "Launcher+ for Denial",
     "provides": [
       {
         "contract": "package:denial_flutter_sdk/launcher.dart#ShellLauncher"

@@ -23,6 +23,7 @@ import 'model/motion.dart';
 import 'model/presets.dart';
 import 'model/tabs.dart';
 import 'model/tab_journal.dart';
+import 'old_names.dart';
 import 'options.dart';
 import 'placement.dart';
 import 'strings.dart';
@@ -104,6 +105,7 @@ enum _BodyMotion { search, mode }
 /// Public so tests can read the selection; not part of any contract.
 class LauncherPlusState extends ConsumerState<LauncherPlus>
     with TickerProviderStateMixin {
+  late final OldNames _oldNames;
   late final TextEditingController _query;
   final ScrollController _scroll = ScrollController();
   final PageController _pages = PageController();
@@ -197,6 +199,7 @@ class LauncherPlusState extends ConsumerState<LauncherPlus>
   @override
   void initState() {
     super.initState();
+    _oldNames = OldNames(ProviderScope.containerOf(context, listen: false));
     _query = TextEditingController()..addListener(_queryChanged);
     _entrance = AnimationController(vsync: this, value: 1);
     _iconsOpen = AnimationController(vsync: this, value: 1);
@@ -233,6 +236,7 @@ class LauncherPlusState extends ConsumerState<LauncherPlus>
 
   @override
   void dispose() {
+    _oldNames.close();
     _syncSubscription?.close();
     _modeSubscription?.close();
     _query
@@ -292,6 +296,7 @@ class LauncherPlusState extends ConsumerState<LauncherPlus>
       if (!mounted || _fitChecked || !widget.launcher.visible) return;
       final phase = ref.read(shellSettingsSyncStatusProvider).phase;
       if (phase != ShellSettingsSyncPhase.ready) return;
+      _oldNames.copy();
       migrateIconMotion(ref);
       _fitChecked = true;
       if (needsFirstFit(ref.read(shellSettingsProvider), phase)) {

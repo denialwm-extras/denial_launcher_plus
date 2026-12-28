@@ -2,12 +2,12 @@ import 'package:flutter/gestures.dart';
 import 'package:flutter/rendering.dart';
 import 'package:denial_flutter_sdk/launcher.dart';
 import 'package:denial_flutter_sdk/state.dart';
-import 'package:denial_launcher_plus/src/options.dart';
-import 'package:denial_launcher_plus/src/model/presets.dart';
+import 'package:licorice_launcher_plus/src/options.dart';
+import 'package:licorice_launcher_plus/src/model/presets.dart';
 
 import 'support/preset_maps.dart';
 
-import 'package:denial_launcher_plus/src/launcher_plus.dart';
+import 'package:licorice_launcher_plus/src/launcher_plus.dart';
 import 'package:material_ui/material_ui.dart' show Icons;
 import 'package:flutter/widgets.dart';
 import 'package:flutter/services.dart';

@@ -12,7 +12,7 @@ import 'model/motion.dart';
 import 'model/tabs.dart';
 
 /// Prefix of every option ID.
-const String optionPrefix = 'denial_launcher_plus';
+const String optionPrefix = 'licorice_launcher_plus';
 
 abstract final class LauncherOptions {
   static const motionMigration = SliderOption(

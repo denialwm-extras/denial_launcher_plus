@@ -1,7 +1,7 @@
 import 'package:denial_flutter_sdk/theme.dart';
 import 'package:denial_flutter_sdk/plugin_settings.dart';
-import 'package:denial_launcher_plus/src/launcher_plus.dart';
-import 'package:denial_launcher_plus/src/options.dart';
+import 'package:licorice_launcher_plus/src/launcher_plus.dart';
+import 'package:licorice_launcher_plus/src/options.dart';
 
 import 'support/preset_maps.dart';
 

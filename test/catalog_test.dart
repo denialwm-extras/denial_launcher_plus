@@ -1,4 +1,4 @@
-import 'package:denial_launcher_plus/src/model/catalog.dart';
+import 'package:licorice_launcher_plus/src/model/catalog.dart';
 import 'package:test/test.dart';
 
 AppEntry app(String id, String name, [String extra = '']) => AppEntry(

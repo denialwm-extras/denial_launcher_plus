@@ -1,5 +1,5 @@
-import 'package:denial_launcher_plus/src/model/tabs.dart';
-import 'package:denial_launcher_plus/src/options.dart';
+import 'package:licorice_launcher_plus/src/model/tabs.dart';
+import 'package:licorice_launcher_plus/src/options.dart';
 import 'package:denial_flutter_sdk/theme.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter/widgets.dart';

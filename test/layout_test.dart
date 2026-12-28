@@ -1,4 +1,4 @@
-import 'package:denial_launcher_plus/src/model/layout.dart';
+import 'package:licorice_launcher_plus/src/model/layout.dart';
 import 'package:test/test.dart';
 
 const anchors = {'center', 'topCenter', 'topLeft'};

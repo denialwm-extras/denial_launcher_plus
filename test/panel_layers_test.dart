@@ -6,9 +6,9 @@ import 'dart:io';
 
 import 'package:denial_flutter_sdk/rendering.dart';
 import 'package:denial_flutter_sdk/theme.dart';
-import 'package:denial_launcher_plus/src/launcher_plus.dart';
-import 'package:denial_launcher_plus/src/model/motion.dart';
-import 'package:denial_launcher_plus/src/options.dart';
+import 'package:licorice_launcher_plus/src/launcher_plus.dart';
+import 'package:licorice_launcher_plus/src/model/motion.dart';
+import 'package:licorice_launcher_plus/src/options.dart';
 import 'package:flutter/gestures.dart';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';

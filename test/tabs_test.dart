@@ -4,9 +4,9 @@
 // Rofi has no strip; an empty search says what did not match.
 import 'dart:convert';
 
-import 'package:denial_launcher_plus/src/launcher_plus.dart';
-import 'package:denial_launcher_plus/src/model/tabs.dart';
-import 'package:denial_launcher_plus/src/options.dart';
+import 'package:licorice_launcher_plus/src/launcher_plus.dart';
+import 'package:licorice_launcher_plus/src/model/tabs.dart';
+import 'package:licorice_launcher_plus/src/options.dart';
 import 'package:flutter/gestures.dart';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';

@@ -1,6 +1,6 @@
-import 'package:denial_launcher_plus/src/model/catalog.dart';
-import 'package:denial_launcher_plus/src/model/layout.dart';
-import 'package:denial_launcher_plus/src/model/motion.dart';
+import 'package:licorice_launcher_plus/src/model/catalog.dart';
+import 'package:licorice_launcher_plus/src/model/layout.dart';
+import 'package:licorice_launcher_plus/src/model/motion.dart';
 import 'package:test/test.dart';
 
 AppEntry _app(String id, String name, [String extra = '']) => AppEntry(

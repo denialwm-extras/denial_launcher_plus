@@ -1,7 +1,7 @@
-# Launcher+
+# Launcher+ for Denial
 
 A new app launcher for [Denial](https://github.com/denialwm/denial), from
-[denialwm-extras](https://github.com/denialwm-extras).
+[Licorice Plugins](https://github.com/licorice-plugins).
 
 Launcher+ takes the place of Denial's standard launcher. It shows your apps in
 two styles, and one key switches between them:
@@ -26,7 +26,7 @@ Open a terminal while Denial is running and paste this line. It swaps the
 standard launcher for Launcher+:
 
 ```sh
-denial-plugins remove denial_launcher && denial-plugins add https://github.com/denialwm-extras/denial_launcher_plus.git && denial-plugins apply
+denial-plugins remove denial_launcher && denial-plugins add https://github.com/licorice-plugins/licorice_launcher_plus.git && denial-plugins apply
 ```
 
 Denial can only use one launcher at a time, so the line removes the standard
@@ -42,7 +42,16 @@ If you ever run `denial-plugins defaults`, Denial turns its standard launcher
 back on. With two launchers on, `denial-plugins apply` stops and changes
 nothing. To fix it, run the install line again. To keep the standard launcher
 instead, run
-`denial-plugins remove denial_launcher_plus && denial-plugins apply`.
+`denial-plugins remove licorice_launcher_plus && denial-plugins apply`.
+
+### If you had it as `denial_launcher_plus`
+
+The package was renamed, so Denial sees a new plugin. Swap the two in one go;
+your settings and shortcuts are kept:
+
+```sh
+denial-plugins remove denial_launcher_plus && denial-plugins add https://github.com/licorice-plugins/licorice_launcher_plus.git && denial-plugins apply
+```
 
 ## Keyboard
 
@@ -117,6 +126,12 @@ A `pubspec_overrides.yaml` file (not in the repository) can point
 - `lib/src/placement.dart`: where the launcher sits on screen.
 - `lib/src/strings.dart`: UI text.
 - `lib/src/launcher_plus.dart` and the files next to it: what you see.
+
+## Trademarks
+
+Licorice Plugins is not affiliated with the Denial project. Denial™ and the
+Denial logo are trademarks of Doctor Logix. See the
+[trademark policy](https://github.com/denialwm/denial/blob/main/TRADEMARKS.md).
 
 ## License
 
