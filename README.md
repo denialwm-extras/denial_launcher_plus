@@ -12,6 +12,14 @@ two styles, and one key switches between them:
 
 The gear in the search bar opens the settings. Changes show up right away.
 
+## Screenshots
+
+<p align="center">
+  <img src="docs/screenshots/app-grid.png" width="80%" alt="The App grid: search bar, settings gear, tabs and suggested apps">
+</p>
+
+A real capture of the top of the App grid.
+
 ## Install
 
 Open a terminal while Denial is running and paste this line. It swaps the
